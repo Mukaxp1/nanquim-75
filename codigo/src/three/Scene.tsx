@@ -62,7 +62,7 @@ function Rig() {
   const group = useRef<THREE.Group>(null)
   const explode = useRef(0)
   const { size, camera } = useThree()
-  const phone = size.width / size.height < 0.8
+  const phone = size.width / size.height < 0.8 || size.width < 1024
   const pointer = useRef({ x: 0, y: 0 })
 
   useEffect(() => {
